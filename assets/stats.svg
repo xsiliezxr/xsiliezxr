@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="96" viewBox="0 0 900 96" font-family="'Segoe UI',Arial,sans-serif">
+<rect x="1" y="1" width="898" height="94" rx="14" fill="#141312" stroke="#2A2826" stroke-width="2"/>
+<g font-weight="800" font-size="30" fill="#F1EFEC"><text x="32" y="48">500</text><text x="152" y="48" fill="#FFB000">7</text><text x="242" y="48">16</text><text x="322" y="48" fill="#FFA474">13</text></g>
+<g font-size="11" fill="#B7B2AA" letter-spacing="1"><text x="32" y="68">CONTRIBUCIONES</text><text x="152" y="68">RACHA</text><text x="242" y="68">REPOS</text><text x="322" y="68">ESTRELLAS</text></g>
+<line x1="420" y1="20" x2="420" y2="76" stroke="#2A2826" stroke-width="2"/>
+<text x="448" y="34" font-size="11" letter-spacing="2" fill="#FF5B14" font-weight="700">LENGUAJES</text>
+<rect x="448" y="44" width="420" height="10" rx="5" fill="#2A2826"/>
+<rect x="448" y="44" width="223" height="10" rx="5" fill="#FF5B14"/><rect x="671" y="44" width="112" height="10" fill="#FFB000"/><rect x="783" y="44" width="56" height="10" fill="#FFA474"/><rect x="839" y="44" width="29" height="10" rx="5" fill="#F1EFEC"/>
+<g font-size="11" fill="#B7B2AA"><text x="448" y="76">JavaScript 53%</text><text x="548" y="76">Java 27%</text><text x="620" y="76">C# 13%</text><text x="680" y="76">CSS 7%</text></g>
+</svg>

@@ -1,0 +1,1120 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - img "Imagen de Sili" [ref=e6]
+    - paragraph [ref=e8]: Armando el recorrido
+  - generic [ref=e9]:
+    - link "Saltar al contenido" [ref=e10] [cursor=pointer]:
+      - /url: "#contenido"
+    - generic [ref=e11]:
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+            - generic:
+              - generic:
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+            - generic:
+              - generic:
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+            - generic:
+              - generic:
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+            - generic:
+              - generic:
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+            - generic:
+              - generic:
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: Sistema Bancario
+                - figure:
+                  - generic: Finalización de prácticas · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025 · Fundación Kinal
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026 · Fundación Kinal
+                - figure:
+                  - generic: Carta de mérito
+                - figure:
+                  - generic: Mi primer setup · 2024
+                - figure:
+                  - generic: STEM Thinking Programme
+                - figure:
+                  - generic: Primer hackathon · UVG 2026
+                - figure:
+                  - generic: AI Dev · Innovation Lab
+                - figure:
+                  - generic: Hackathon · UFG El Salvador 2026
+                - figure:
+                  - generic: Masterclass de Python
+                - figure:
+                  - generic: Expokinal 2025 · primer gran proyecto
+                - figure:
+                  - generic: Tech Day
+                - figure:
+                  - generic: Del colegio al mundo · 2026
+                - figure:
+                  - generic: AI DataWorkshop
+                - figure:
+                  - generic: Segundo pitch · EcoBuild
+                - figure:
+                  - generic: "Cisco CCNA: Introducción a Redes"
+                - figure:
+                  - generic: "Cisco CCNA: IT Essentials"
+                - figure:
+                  - generic: Hacklatam 2026 · UFM 2026
+                - figure:
+                  - generic: Buildathon Semana de la Construcción 2026
+                - figure:
+                  - generic: AI Sentinel
+                - figure:
+                  - generic: Primer pitch en Hackaton TEC · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2026
+                - figure:
+                  - generic: EcoBuild
+                - figure:
+                  - generic: Funcionamiento de ARJava · Fundación Kinal
+                - figure:
+                  - generic: Beca simbólica Fundación BI 2025
+                - figure:
+                  - generic: Gestión de Restaurantes
+                - figure:
+                  - generic: Top 6 practicantes · CombexIM
+      - generic:
+        - generic:
+          - generic:
+            - generic: f(x) = ∫ x² dx
+            - generic: O(n log n) · Δx = v₀t + ½at²
+            - generic: "git commit -m \"feat: kinal-fullstack\""
+            - generic: x = (-b ± √(b² - 4ac)) / 2a
+          - img:
+            - generic: y = mx + b
+            - generic: f(x) = x + 1
+            - generic:
+              - generic: a
+              - generic: b
+              - generic: c
+              - generic: a² + b² = c²
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - generic: angel@kinal:~
+              - generic: bash · interactivo
+            - generic:
+              - paragraph:
+                - generic: angel@kinal:~$
+                - text: pnpm run dev
+              - paragraph: "> compiled"
+              - paragraph: "> ready"
+              - paragraph: "> listening"
+              - paragraph: trayectoria
+              - paragraph: hackathones
+              - paragraph: combex
+              - generic:
+                - generic: angel@kinal:~$
+                - textbox:
+                  - /placeholder: help
+      - generic:
+        - generic:
+          - generic:
+            - complementary
+            - complementary:
+              - paragraph: Explorer
+              - paragraph: PORTAFOLIO
+              - list:
+                - listitem: vision.py
+                - listitem: graphics.js
+                - listitem: server.js
+            - generic:
+              - tablist:
+                - tab: vision.py
+                - tab: graphics.js
+                - tab: server.js
+              - generic:
+                - generic [ref=e12]:
+                  - generic [ref=e13]:
+                    - generic [ref=e14]: "1"
+                    - generic [ref=e15]: "2"
+                    - generic [ref=e16]: "3"
+                    - generic [ref=e17]: "4"
+                    - generic [ref=e18]: "5"
+                    - generic [ref=e19]: "6"
+                    - generic [ref=e20]: "7"
+                    - generic [ref=e21]: "8"
+                  - generic [ref=e22]:
+                    - generic [ref=e23]: from sentinel.vision import YoloService
+                    - generic [ref=e25]: detector = YoloService(weights="sentinel.pt")
+                    - generic [ref=e26]: frame = camera.read()
+                    - generic [ref=e27]: boxes = detector.find(frame)
+                    - generic [ref=e28]: "for box in boxes:"
+                    - generic [ref=e29]: ar.draw(box)
+                    - generic [ref=e30]: track.push(box.center)
+                - complementary:
+                  - paragraph: Copilot
+                  - paragraph: Aquí ves OpenCV, YOLO y Python trabajando para leer el mundo físico en tiempo real.
+              - generic:
+                - generic: vision.py · editing
+                - generic: UTF-8
+                - generic: Visión
+                - generic: Ln 1, Col 1
+      - generic: 240807LEONES
+      - generic:
+        - generic:
+          - generic:
+            - heading "Angel Siliezar" [level=1]:
+              - text: Angel
+              - generic: Siliezar
+            - paragraph: Desarrollador Full Stack || Desarrollador de IA
+            - paragraph: Constuyo soluciones y agilización de procesos mediante software e Inteligencia Artificial que sean escalables y mantenibles.
+            - paragraph: Me apasiona la tecnología y la innovación. Me gusta crear soluciones tecnológicas que impacten positivamente en la vida de las personas.
+            - generic:
+              - button "Ver experiencia" [ref=e32]
+              - button "Contacto" [ref=e33]
+              - button "Repetir intro" [ref=e34]
+          - img "Angel Siliezar" [ref=e36]
+      - generic:
+        - generic:
+          - generic:
+            - paragraph:
+              - generic: ¿Dónde aprendió a construir?
+            - paragraph:
+              - generic: Cuando tocó entregar.
+            - paragraph:
+              - generic: Cuando algo se rompió y tocó arreglarlo.
+      - generic:
+        - generic:
+          - generic:
+            - paragraph:
+              - generic: Si
+              - generic: lo
+              - generic: puedes
+              - generic: imaginar,
+              - generic: lo
+              - generic: puedes
+              - generic: programar.
+            - paragraph:
+              - generic: Último
+              - generic: año
+              - generic: en
+              - generic: Kinal.
+              - generic: Listo
+              - generic: para
+              - generic: el
+              - generic: primer
+              - generic: rol.
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - article:
+                - generic:
+                  - paragraph: Bienvenido a mi portafolio
+                  - heading [level=2]: Me llamo Sili...
+                  - paragraph: Soy el asistente de Angel. Te voy a mostrar quién es, qué ha construido y cómo trabaja.
+                  - paragraph: Puedes interactuar con la torre y el teclado del setup.
+                  - paragraph: Si tienes una pregunta, abre a Sili desde la esquina inferior derecha.
+                  - button: Repetir tutorial
+            - generic:
+              - article:
+                - generic:
+                  - paragraph: RECORRIDO
+                  - heading [level=2]: ¿Qué vas a encontrar?
+                  - generic:
+                    - button:
+                      - generic: ¿Quién es Angel?
+                      - generic: "04"
+                    - button:
+                      - generic: ¿Donde se formó?
+                      - generic: "03"
+                    - button:
+                      - generic: Qué ha construido
+                      - generic: "02"
+                    - button:
+                      - generic: Con qué construye
+                      - generic: "01"
+                    - button:
+                      - generic: En qué anda ahora
+                      - generic: "00"
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - article:
+                - heading [level=2]: ¿Quién es Angel Siliezar?
+                - generic:
+                  - paragraph: "Te cuento cómo empezó: no había un mapa, solo curiosidad y una computadora que Angel quería entender."
+                  - paragraph: "Con el tiempo esa curiosidad se volvió su forma de trabajar: preguntar, probar y arreglar lo que se rompe."
+                  - paragraph: "La frase que se quedó con Angel desde su formación es sencilla:"
+                - paragraph: "\"El trabajo bien hecho.\""
+            - generic:
+              - article:
+                - generic:
+                  - paragraph: "\"Busco construir software útil dentro de la industria y en la vida de las personas\"."
+                  - paragraph: Una frase que el repite mucho... Además trabaja bien con equipos, tiene responsabilidad y ganas de esforzarse.
+                  - paragraph: Esta en busca de sus primeras experiencias formales para seguir creciendo con trabajo real y saltar a nuevos retos.
+                - generic:
+                  - paragraph: ¿Quieres leer más?
+                - link:
+                  - /url: /history
+                  - text: Leer la historia
+      - generic:
+        - generic:
+          - button
+          - generic:
+            - generic:
+              - article:
+                - heading [level=2]: Formación académica
+                - generic:
+                  - paragraph: "Te cuento dónde empezó su formación: en Fe y Alegría No. 9-40 aprendió a trabajar con personas, participar y hacerse responsable de lo que empezaba."
+                  - paragraph: "Después llegó a Fundación Kinal, donde esas habilidades encontraron un oficio: desarrollo de software."
+                - paragraph: Si quieres ver la evidencia, te llevo a Galería y Reconocimientos.
+                - link:
+                  - /url: /certificaciones
+                  - text: Ver reconocimientos
+            - generic:
+              - article:
+                - heading [level=2]: Formación técnica y profesional
+                - generic:
+                  - paragraph: "Aquí te muestro lo que aprendió en Kinal: programar, trabajar con Git y separar un problema grande en entregas que sí se pueden probar."
+                  - paragraph: "En 2026 salió del salón: hackatones, pitches, eventos y prácticas donde tuvo que entregar con el reloj encima."
+                - paragraph: En 2027 continuará con Ingeniería en Sistemas en la UMG. Te seguiré contando cómo estudia y trabaja en lo que ya está construyendo.
+                - link:
+                  - /url: /gallery?frame=1
+                  - text: Ver la galería
+      - generic:
+        - generic:
+          - button
+          - generic:
+            - generic:
+              - article:
+                - heading [level=2]: ¿Qué ha construido?
+                - generic:
+                  - paragraph: "Fijate que aprendió a entregar: soluciones problemas concretos y poco tiempo para decidir qué sí entra."
+                  - paragraph: "Vacacionista · asesor de ventas, Desde los 15 años. Te cuento cómo empezó: trabajó desde los 15 para armarse un setup decente. No era un rol tech, pero aprendió a hablar con gente, aguantar ritmo y no congelarse ante el cliente."
+                  - paragraph: "Hackathones. Aquí te muestro UVG con The502Project (Open2) y UFG en El Salvador: producto con poco tiempo, poco sueño y mucha presión."
+            - generic:
+              - article:
+                - heading [level=2]: Prácticas en Combex
+                - generic:
+                  - paragraph: 400 horas. Software aplicado a la logística de carga aérea.
+                  - paragraph: Comunidad The502Project. Participo en la comunidad tech de Guatemala. En la Cursor Hackathon de Ciudad de Guatemala se juntaron 140 personas y el 60% vivía su primera hackatón.
+                - link:
+                  - /url: /history#about-path
+                  - text: Arco en Historia
+                - link:
+                  - /url: /experiencia
+                  - text: Registro completo
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - article:
+                - heading [level=2]: Te muestro las herramientas en acción
+                - generic:
+                  - paragraph: No es una lista de nombres. Te muestro las herramientas que Angel ya usó para construir, probar y desplegar.
+                  - paragraph: vision.py · Visión
+                  - paragraph: Aquí ves OpenCV, YOLO y Python trabajando para leer el mundo físico en tiempo real.
+                  - paragraph: graphics.js · Gráficos 3D
+                  - paragraph: Te muestro Three.js en este portafolio y JMonkeyEngine en el render de AR Java.
+            - generic:
+              - article:
+                - paragraph: server.js · Full stack
+                - heading [level=2]: Full stack
+                - generic:
+                  - paragraph: Aquí ves React, Node, Express y bases relacionales y no relacionales, incluido un SaaS de restaurantes.
+                  - paragraph: Certificaciones
+                  - paragraph: "Te dejo el índice; el archivo está en el piso de estudios: Cisco CCNA e ITN, STEM, Fundación BI, Tech Day, AI Dev y Python."
+                - link:
+                  - /url: /skills
+                  - text: Abrir herramientas
+      - generic:
+        - generic:
+          - generic:
+            - generic:
+              - article:
+                - heading [level=2]:
+                  - text: En resumen es...
+                  - generic: Un apasionado por construir
+                - generic:
+                  - paragraph: Angel está abierto a oportunidades de trabajo en Guatemala, remoto o por proyectos freelance.
+                  - paragraph: Ciudad de Guatemala
+            - generic:
+              - article:
+                - generic:
+                  - paragraph: La compuerta del suelo sigue cerrada. El piso -1 está bloqueado. Si encuentras los 5 hobbies, se abre una sección secreta.
+                  - paragraph: Gracias por bajar hasta aquí. Yo te seguiré guiando si quieres conocer más.
+                - generic:
+                  - link:
+                    - /url: /contact
+                    - text: Contacto
+                  - link:
+                    - /url: /projects
+                    - text: Proyectos
+      - generic:
+        - generic:
+          - article:
+            - paragraph: Sala secreta · -1
+            - heading [level=2]: Recompensas
+            - paragraph: Si llegaste hasta aquí, o te aburriste mucho, o nos vamos a llevar bien. Esto no va en el CV.
+            - paragraph: Recompensas próximamente. Por ahora, escríbeme por WhatsApp si quieres coordinar algo.
+          - article:
+            - paragraph: Sala secreta
+            - paragraph: "Cumplo años el mismo día que Kobe Bryant. Su mentalidad me pegó duro, en la cancha y en el código. Quería representar a Guatemala. La beca en Leones se cortó por temas personales, pero la cancha de colonia sigue. Años después apareció un tema con los riñones: hay que cuidar el ritmo."
+            - paragraph: "Si leíste hasta acá: curiosidad y disciplina. O aburrimiento. Prefiero pensar que lo primero."
+            - link:
+              - /url: https://wa.me/50255363452?text=Hola%2C%20vi%20tu%20portafolio%20y%20quiero%20hablar%20de%20un%20proyecto.
+              - text: WhatsApp directo
+  - contentinfo [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - paragraph [ref=e40]: Angel Siliezar · Pieza de cierre
+        - paragraph [ref=e41]: Ciudad de Guatemala
+      - generic [ref=e42]:
+        - generic "Manos" [ref=e43]
+        - paragraph:
+          - generic: En resumen es...
+          - generic: Un apasionado por construir
+      - generic [ref=e45]:
+        - paragraph [ref=e46]: Angel está abierto a oportunidades de trabajo en Guatemala, remoto o por proyectos freelance.
+        - generic [ref=e47]:
+          - navigation "Recorrido" [ref=e48]:
+            - paragraph [ref=e49]: Recorrido
+            - list [ref=e50]:
+              - listitem [ref=e51]:
+                - link "Historia" [ref=e52] [cursor=pointer]:
+                  - /url: /history
+              - listitem [ref=e53]:
+                - link "Experiencia" [ref=e54] [cursor=pointer]:
+                  - /url: /experiencia
+              - listitem [ref=e55]:
+                - link "Galería" [ref=e56] [cursor=pointer]:
+                  - /url: /gallery
+              - listitem [ref=e57]:
+                - link "Reconocimientos" [ref=e58] [cursor=pointer]:
+                  - /url: /certificaciones
+              - listitem [ref=e59]:
+                - link "Proyectos" [ref=e60] [cursor=pointer]:
+                  - /url: /projects
+              - listitem [ref=e61]:
+                - link "Habilidades" [ref=e62] [cursor=pointer]:
+                  - /url: /skills
+              - listitem [ref=e63]:
+                - link "Contacto" [ref=e64] [cursor=pointer]:
+                  - /url: /contact
+          - navigation "Contacto" [ref=e65]:
+            - paragraph [ref=e66]: Contacto
+            - list [ref=e67]:
+              - listitem [ref=e68]:
+                - link "Escribirme" [ref=e69] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e70]:
+                - link "Email" [ref=e71] [cursor=pointer]:
+                  - /url: mailto:asiliezar.personal@gmail.com
+              - listitem [ref=e72]:
+                - link "LinkedIn" [ref=e73] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/angel-siliezar-ce/
+              - listitem [ref=e74]:
+                - link "GitHub" [ref=e75] [cursor=pointer]:
+                  - /url: https://github.com/xsiliezxr
+              - listitem [ref=e76]:
+                - link "GitHub Kinal" [ref=e77] [cursor=pointer]:
+                  - /url: https://github.com/asiliezar-2024342
+              - listitem [ref=e78]:
+                - link "asiliezar.personal@gmail.com" [ref=e79] [cursor=pointer]:
+                  - /url: mailto:asiliezar.personal@gmail.com
+            - button "Pieza oculta" [ref=e81] [cursor=pointer]
+      - generic [ref=e82]:
+        - paragraph [ref=e83]: © 2026 Angel Siliezar. Hecho a mano en Guatemala.
+        - paragraph [ref=e84]:
+          - text: "Setup 3D:"
+          - link "Gaming Setup v2" [ref=e85] [cursor=pointer]:
+            - /url: https://sketchfab.com/3d-models/gaming-setup-v2-low-poly-c4aafe2ed67841b9b52e80e8e469dbb8
+          - text: ·
+          - link "CC BY 4.0" [ref=e86] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by/4.0/

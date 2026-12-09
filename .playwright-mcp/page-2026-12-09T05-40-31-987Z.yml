@@ -1,0 +1,598 @@
+- generic [ref=f1e3]:
+  - link "Saltar al contenido" [ref=f1e4] [cursor=pointer]:
+    - /url: "#contenido"
+  - banner [ref=f1e5]:
+    - generic [ref=f1e6]:
+      - link "Angel Siliezar" [ref=f1e7] [cursor=pointer]:
+        - /url: /
+      - group "Idioma" [ref=f1e8]:
+        - button "ES" [pressed] [ref=f1e9] [cursor=pointer]
+        - button "EN" [ref=f1e10] [cursor=pointer]
+      - navigation "Páginas" [ref=f1e11]:
+        - generic [ref=f1e12]:
+          - link "Inicio" [ref=f1e13] [cursor=pointer]:
+            - /url: /
+          - link "Historia" [ref=f1e14] [cursor=pointer]:
+            - /url: /history
+          - link "Experiencia" [ref=f1e15] [cursor=pointer]:
+            - /url: /experiencia
+          - link "Galería" [ref=f1e16] [cursor=pointer]:
+            - /url: /gallery
+          - link "Reconocimientos" [ref=f1e17] [cursor=pointer]:
+            - /url: /certificaciones
+          - link "Proyectos" [ref=f1e18] [cursor=pointer]:
+            - /url: /projects
+          - link "Habilidades" [ref=f1e19] [cursor=pointer]:
+            - /url: /skills
+          - link "Contacto" [ref=f1e20] [cursor=pointer]:
+            - /url: /contact
+  - main [ref=f1e21]:
+    - heading "Tres Más destacados" [level=1] [ref=f1e24]:
+      - text: Tres
+      - generic [ref=f1e25]: Más destacados
+    - region "Proyectos destacados" [ref=f1e26]:
+      - generic [ref=f1e28]:
+        - generic [ref=f1e29]:
+          - article [ref=f1e30]:
+            - generic [ref=f1e31]:
+              - generic [ref=f1e32]:
+                - generic [ref=f1e33]:
+                  - generic [ref=f1e34]: "01"
+                  - generic [ref=f1e35]: / 03
+                  - generic [ref=f1e36]: Equipo · Scrum Master y desarrollador principal de visión
+                - heading "AI Sentinel" [level=2] [ref=f1e37]
+                - paragraph [ref=f1e38]: Asistencia y uniforme revisados por cámara, en tiempo real.
+                - paragraph [ref=f1e39]: "Desarrollé casi todo el servicio de visión en Python: FastAPI, reconocimiento facial con ChromaDB y detección de prendas con YOLO. También dockericé el servicio con soporte para GPU y amplié el backend Node.js con Socket.IO, cámaras, reportes Excel, rate limit y healthcheck. Como Scrum Master, integré entregas entre cuatro repositorios."
+                - list "Stack técnico" [ref=f1e40]:
+                  - listitem [ref=f1e41]: IA
+                  - listitem [ref=f1e42]: Python
+                  - listitem [ref=f1e43]: FastAPI
+                  - listitem [ref=f1e44]: YOLO
+                  - listitem [ref=f1e45]: ChromaDB
+                  - listitem [ref=f1e46]: Docker
+                  - listitem [ref=f1e47]: Node.js
+                  - listitem [ref=f1e48]: Socket.IO
+                - generic [ref=f1e49]:
+                  - paragraph [ref=f1e50]: Arquitectura multi-repositorio (5)
+                  - list "Repositorios del sistema" [ref=f1e51]:
+                    - listitem [ref=f1e52]:
+                      - link "client-aisentinel · JS" [ref=f1e53] [cursor=pointer]:
+                        - /url: https://github.com/Grupo1-AISentinel/client-aisentinel
+                        - generic [ref=f1e54]: client-aisentinel
+                        - generic [ref=f1e55]: · JS
+                    - listitem [ref=f1e56]:
+                      - link "server-auth · JS" [ref=f1e57] [cursor=pointer]:
+                        - /url: https://github.com/Grupo1-AISentinel/server-auth-aisentinel
+                        - generic [ref=f1e58]: server-auth
+                        - generic [ref=f1e59]: · JS
+                    - listitem [ref=f1e60]:
+                      - link "server-admin · JS" [ref=f1e61] [cursor=pointer]:
+                        - /url: https://github.com/Grupo1-AISentinel/server-admin-aisentinel
+                        - generic [ref=f1e62]: server-admin
+                        - generic [ref=f1e63]: · JS
+                    - listitem [ref=f1e64]:
+                      - link "server-pyimage · Python" [ref=f1e65] [cursor=pointer]:
+                        - /url: https://github.com/Grupo1-AISentinel/server-pyimage-aisentinel
+                        - generic [ref=f1e66]: server-pyimage
+                        - generic [ref=f1e67]: · Python
+                    - listitem [ref=f1e68]:
+                      - link "orquestador · Ops" [ref=f1e69] [cursor=pointer]:
+                        - /url: https://github.com/Grupo1-AISentinel/orquestador-aisentinel
+                        - generic [ref=f1e70]: orquestador
+                        - generic [ref=f1e71]: · Ops
+                - generic [ref=f1e72]:
+                  - link "Ver organización" [ref=f1e73] [cursor=pointer]:
+                    - /url: https://github.com/orgs/Grupo1-AISentinel/repositories
+                    - text: Ver organización
+                    - generic [ref=f1e74]: →
+                  - link "Cliente web" [ref=f1e75] [cursor=pointer]:
+                    - /url: https://github.com/Grupo1-AISentinel/client-aisentinel
+                    - text: Cliente web
+                    - generic [ref=f1e76]: ↗
+              - generic [ref=f1e77]:
+                - generic [ref=f1e78]:
+                  - generic [ref=f1e79]: SISTEMA 01
+                  - generic [ref=f1e82]: Equipo · Scrum Master y desarrollador principal de visión
+                - img "AI Sentinel" [ref=f1e84]
+          - article:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "02"
+                  - generic: / 03
+                  - generic: Prototipo en evolución · Desarrollador full-stack y responsable de datos
+                - heading [level=2]: EcoBuild
+                - paragraph: Comparar materiales de construcción sostenibles con datos reales de Guatemala.
+                - paragraph: "Construí la primera versión de la app en React y TypeScript: catálogo, comparador, fichas, login, perfiles, licitaciones, proveedores, inversionistas y un mapa de proveedores cercanos. Recolecté precios y datos de proveedores guatemaltecos con Firecrawl y los convertí en datos listos para la aplicación con Python. El prototipo obtuvo el tercer lugar en la Buildathon de la Semana de la Construcción 2026."
+                - list:
+                  - listitem: React
+                  - listitem: TypeScript
+                  - listitem: Vite
+                  - listitem: Three.js
+                  - listitem: GSAP
+                  - listitem: Firecrawl
+                  - listitem: Python
+                - generic:
+                  - link:
+                    - /url: https://ecobuild-gt.vercel.app
+                    - text: Demo
+                    - generic: ↗
+              - generic:
+                - generic:
+                  - generic: SISTEMA 02
+                  - generic: Prototipo en evolución · Desarrollador full-stack y responsable de datos
+          - article:
+            - generic:
+              - generic:
+                - generic:
+                  - generic: "03"
+                  - generic: / 03
+                  - generic: Equipo · Desarrollador backend y frontend
+                - heading [level=2]: Gestión de Restaurantes
+                - paragraph: Pedidos, reservas y administración de restaurantes en un solo sistema.
+                - paragraph: Construí el servicio de autenticación en C# .NET 8 por capas, con PostgreSQL, roles y JWT compartidos. También desarrollé buena parte de la API Node.js con MongoDB para platillos, eventos, empleados, promociones, comentarios y avisos por correo; además de la app de clientes y el login del panel administrativo. Documenté los endpoints para facilitar la integración del equipo.
+                - list:
+                  - listitem: C#
+                  - listitem: .NET 8
+                  - listitem: PostgreSQL
+                  - listitem: JWT
+                  - listitem: Node.js
+                  - listitem: Express
+                  - listitem: MongoDB
+                  - listitem: React
+                - generic:
+                  - paragraph: Arquitectura multi-repositorio (4)
+                  - list:
+                    - listitem:
+                      - link:
+                        - /url: https://github.com/Grupo-1-Gestion-de-Restaurantes/GestionDeRestaurantes
+                        - generic: GestionDeRestaurantes
+                        - generic: · JS
+                    - listitem:
+                      - link:
+                        - /url: https://github.com/Grupo-1-Gestion-de-Restaurantes/AuthServiceGestionDeRestaurantes
+                        - generic: AuthService
+                        - generic: · C#
+                    - listitem:
+                      - link:
+                        - /url: https://github.com/Grupo-1-Gestion-de-Restaurantes/Client-GestionDeRestaurantes
+                        - generic: Client-Admin
+                        - generic: · JS
+                    - listitem:
+                      - link:
+                        - /url: https://github.com/Grupo-1-Gestion-de-Restaurantes/ClientUserGestionRestaurantes
+                        - generic: Client-User
+                        - generic: · JS
+                - generic:
+                  - link:
+                    - /url: https://clientusergestionrestaurantes.web.app
+                    - text: Demo
+                    - generic: ↗
+                  - link:
+                    - /url: https://github.com/orgs/Grupo-1-Gestion-de-Restaurantes/repositories
+                    - text: Ver organización
+                    - generic: →
+                  - link:
+                    - /url: https://client-gestionderestaurantes.web.app
+                    - text: Demo panel admin
+                    - generic: ↗
+                  - link:
+                    - /url: https://github.com/Grupo-1-Gestion-de-Restaurantes/GestionDeRestaurantes
+                    - text: API de dominio
+                    - generic: ↗
+              - generic:
+                - generic:
+                  - generic: SISTEMA 03
+                  - generic: Equipo · Desarrollador backend y frontend
+        - paragraph [ref=f1e85]: 01 / 03AI Sentinel
+    - region [ref=f1e86]:
+      - generic [ref=f1e87]:
+        - generic [ref=f1e88]:
+          - generic [ref=f1e89]: "14"
+          - paragraph [ref=f1e90]: Proyectosen archivo
+        - generic [ref=f1e91]:
+          - heading "Más proyectos" [level=2] [ref=f1e92]
+          - paragraph [ref=f1e93]: Piezas personales, visión por computadora, backends y laboratorios académicos en Kinal. Cada tarjeta abre su código fuente o despliegue activo.
+      - generic [ref=f1e94]:
+        - group "Filtrar archivo" [ref=f1e95]:
+          - button "Todos" [pressed] [ref=f1e96]
+          - button "Personal" [ref=f1e97]
+          - button "Taller" [ref=f1e98]
+          - button "Equipo" [ref=f1e99]
+        - paragraph [ref=f1e100]: 14 registros
+      - list [ref=f1e101]:
+        - listitem [ref=f1e102]:
+          - article [ref=f1e103]:
+            - generic [ref=f1e104]:
+              - generic [ref=f1e105]:
+                - generic [ref=f1e106]: "#01 · Hackatón"
+                - generic [ref=f1e107]: UI/UX, frontend e integración de voz
+              - heading "Q-Talk" [level=3] [ref=f1e108]
+              - paragraph [ref=f1e109]: Practicar inglés hablando por voz con un tutor de IA.
+              - paragraph [ref=f1e110]: Diseñé y construí el frontend en React para la landing, el test de nivel, los cursos, el perfil y los reportes de llamada. Integré Gemini Live mediante WebSocket, incluyendo captura y reproducción de audio en el navegador y el estado de la conversación.
+            - generic [ref=f1e111]:
+              - list "Tecnologías" [ref=f1e112]:
+                - listitem [ref=f1e113]: React
+                - listitem [ref=f1e114]: Vite
+                - listitem [ref=f1e115]: Tailwind
+                - listitem [ref=f1e116]: Zustand
+                - listitem [ref=f1e117]: Three.js
+                - listitem [ref=f1e118]: WebSocket
+                - listitem [ref=f1e119]: Gemini Live
+                - listitem [ref=f1e120]: Supabase
+              - generic [ref=f1e121]:
+                - link "Demo" [ref=f1e122] [cursor=pointer]:
+                  - /url: https://hackaton-hacktech.vercel.app
+                  - text: Demo
+                  - generic [ref=f1e123]: ↗
+                - link "Ver repositorio" [ref=f1e124] [cursor=pointer]:
+                  - /url: https://github.com/Narizaico-code/hackaton-hacktech
+                  - text: Ver repositorio
+                  - generic [ref=f1e125]: →
+        - listitem [ref=f1e126]:
+          - article [ref=f1e127]:
+            - generic [ref=f1e128]:
+              - generic [ref=f1e129]:
+                - generic [ref=f1e130]: "#02 · Buildathon"
+                - generic [ref=f1e131]: Backend y despliegue
+              - heading "Shoot AI" [level=3] [ref=f1e132]
+              - paragraph [ref=f1e133]: De un brief de moda a outfits reales listos para una sesión.
+              - paragraph [ref=f1e134]: Construí el backend en Express con Supabase para empresas, clientes, proyectos y catálogo de prendas. Implementé la extracción de requisitos con un LLM, análisis de imágenes con OpenAI y emparejamiento por paleta de color. También integré Firecrawl, Cloudinary, lectura de PDF, proxy, CORS y despliegue.
+            - generic [ref=f1e135]:
+              - list "Tecnologías" [ref=f1e136]:
+                - listitem [ref=f1e137]: Node.js
+                - listitem [ref=f1e138]: Express
+                - listitem [ref=f1e139]: Supabase
+                - listitem [ref=f1e140]: OpenAI
+                - listitem [ref=f1e141]: Firecrawl
+                - listitem [ref=f1e142]: Cloudinary
+                - listitem [ref=f1e143]: React
+                - listitem [ref=f1e144]: Netlify
+              - generic [ref=f1e145]:
+                - link "Demo" [ref=f1e146] [cursor=pointer]:
+                  - /url: https://shoot-ai.netlify.app
+                  - text: Demo
+                  - generic [ref=f1e147]: ↗
+                - link "Backend" [ref=f1e148] [cursor=pointer]:
+                  - /url: https://github.com/xsiliezxr/server-shootai
+                  - text: Backend
+                  - generic [ref=f1e149]: →
+                - link "Frontend del equipo" [ref=f1e150] [cursor=pointer]:
+                  - /url: https://github.com/Bargueta-2024358/front-shootAI-provisional
+                  - text: Frontend del equipo
+                  - generic [ref=f1e151]: ↗
+        - listitem [ref=f1e152]:
+          - article [ref=f1e153]:
+            - generic [ref=f1e154]:
+              - generic [ref=f1e155]:
+                - generic [ref=f1e156]: "#03 · Equipo"
+                - generic [ref=f1e157]: Desarrollador backend y frontend
+              - heading "Sistema Bancario" [level=3] [ref=f1e158]
+              - paragraph [ref=f1e159]: Cuentas, transacciones y pagos en web y móvil.
+              - paragraph [ref=f1e160]: Armé la base del servicio de autenticación en C# .NET 8 por capas y con Docker. Desarrollé el CRUD de transacciones, sus validaciones y la cuenta inicial del banco; también implementé el login y la verificación de correo en web y el flujo de pagos en React Native con Expo.
+            - generic [ref=f1e161]:
+              - list "Tecnologías" [ref=f1e162]:
+                - listitem [ref=f1e163]: C#
+                - listitem [ref=f1e164]: .NET 8
+                - listitem [ref=f1e165]: PostgreSQL
+                - listitem [ref=f1e166]: Node.js
+                - listitem [ref=f1e167]: Express
+                - listitem [ref=f1e168]: MongoDB
+                - listitem [ref=f1e169]: React
+                - listitem [ref=f1e170]: React Native
+              - generic [ref=f1e171]:
+                - link "Ver organización" [ref=f1e172] [cursor=pointer]:
+                  - /url: https://github.com/Grupo-1-Sistema-Bancario
+                  - text: Ver organización
+                  - generic [ref=f1e173]: →
+                - link "Repositorio del equipo" [ref=f1e174] [cursor=pointer]:
+                  - /url: https://github.com/Grupo-1-Sistema-Bancario
+                  - text: Repositorio del equipo
+                  - generic [ref=f1e175]: ↗
+        - listitem [ref=f1e176]:
+          - article [ref=f1e177]:
+            - generic [ref=f1e178]:
+              - generic [ref=f1e179]:
+                - generic [ref=f1e180]: "#04 · Prueba técnica"
+                - generic [ref=f1e181]: Frontend e integración
+              - heading "InvenTech" [level=3] [ref=f1e182]
+              - paragraph [ref=f1e183]: Inventario, alertas de stock y reportes exportables.
+              - paragraph [ref=f1e184]: Diseñé las pantallas de autenticación y dashboard en React. Implementé la exportación de reportes a PDF y Excel, la edición del perfil e integración de entregas mediante pull requests y documentación.
+            - generic [ref=f1e185]:
+              - list "Tecnologías" [ref=f1e186]:
+                - listitem [ref=f1e187]: React
+                - listitem [ref=f1e188]: Node.js
+                - listitem [ref=f1e189]: Express
+                - listitem [ref=f1e190]: PostgreSQL
+                - listitem [ref=f1e191]: MongoDB
+                - listitem [ref=f1e192]: JWT
+              - link "Ver repositorio" [ref=f1e194] [cursor=pointer]:
+                - /url: https://github.com/ProgrammerSosa/Prueba-Tecnica-Grupo1
+                - text: Ver repositorio
+                - generic [ref=f1e195]: →
+        - listitem [ref=f1e196]:
+          - article [ref=f1e197]:
+            - generic [ref=f1e198]:
+              - generic [ref=f1e199]:
+                - generic [ref=f1e200]: "#05 · Proyecto propio"
+                - generic [ref=f1e201]: Autor único
+              - heading "Your Voice" [level=3] [ref=f1e202]
+              - paragraph [ref=f1e203]: Backend seguro para una red de opiniones.
+              - paragraph [ref=f1e204]: Construí el servicio de autenticación en C# .NET 8 con verificación en dos pasos, autorización por token y cambio de contraseña. También desarrollé el servicio de publicaciones en Node.js con categorías, publicaciones y comentarios validados.
+            - generic [ref=f1e205]:
+              - list "Tecnologías" [ref=f1e206]:
+                - listitem [ref=f1e207]: C#
+                - listitem [ref=f1e208]: .NET 8
+                - listitem [ref=f1e209]: PostgreSQL
+                - listitem [ref=f1e210]: JWT
+                - listitem [ref=f1e211]: Node.js
+                - listitem [ref=f1e212]: Express
+                - listitem [ref=f1e213]: MongoDB
+              - generic [ref=f1e214]:
+                - link "Servicio de autenticación" [ref=f1e215] [cursor=pointer]:
+                  - /url: https://github.com/xsiliezxr/server-auth-yourvoice
+                  - text: Servicio de autenticación
+                  - generic [ref=f1e216]: →
+                - link "Servicio de publicaciones" [ref=f1e217] [cursor=pointer]:
+                  - /url: https://github.com/xsiliezxr/server-user-yourvoice
+                  - text: Servicio de publicaciones
+                  - generic [ref=f1e218]: ↗
+        - listitem [ref=f1e219]:
+          - article [ref=f1e220]:
+            - generic [ref=f1e221]:
+              - generic [ref=f1e222]:
+                - generic [ref=f1e223]: "#06 · Hackatón"
+                - generic [ref=f1e224]: Frontend de la landing
+              - heading "RASTRO" [level=3] [ref=f1e225]
+              - paragraph [ref=f1e226]: Retos de fotografía en el mapa para explorar la ciudad.
+              - paragraph [ref=f1e227]: Armé la estructura inicial del frontend y diseñé la landing con una escena de ciudad en 3D y animaciones al hacer scroll. El proyecto propone validar fotos con IA y competir en un ranking en tiempo real.
+            - generic [ref=f1e228]:
+              - list "Tecnologías" [ref=f1e229]:
+                - listitem [ref=f1e230]: React
+                - listitem [ref=f1e231]: Vite
+                - listitem [ref=f1e232]: Three.js
+                - listitem [ref=f1e233]: Convex
+                - listitem [ref=f1e234]: Firebase
+              - link "Demo" [ref=f1e236] [cursor=pointer]:
+                - /url: https://hakaton-cf0f7.web.app
+                - text: Demo
+                - generic [ref=f1e237]: ↗
+        - listitem [ref=f1e238]:
+          - article [ref=f1e239]:
+            - generic [ref=f1e240]:
+              - generic [ref=f1e241]:
+                - generic [ref=f1e242]: "#07 · Prototipo"
+                - generic [ref=f1e243]: Autor
+              - heading "Veka" [level=3] [ref=f1e244]
+              - paragraph [ref=f1e245]: Todas las becas para guatemaltecos en un solo lugar.
+              - paragraph [ref=f1e246]: Construí el prototipo completo como monorepo con API, web y base de datos. Implementé el buscador, las fichas de becas, el seguimiento con checklist y el calendario para organizar fechas importantes.
+            - generic [ref=f1e247]:
+              - list "Tecnologías" [ref=f1e248]:
+                - listitem [ref=f1e249]: Node.js
+                - listitem [ref=f1e250]: Prisma
+                - listitem [ref=f1e251]: PostgreSQL
+                - listitem [ref=f1e252]: Docker
+                - listitem [ref=f1e253]: Gemini
+              - link "Demo" [ref=f1e255] [cursor=pointer]:
+                - /url: https://vekaprototipe.vercel.app
+                - text: Demo
+                - generic [ref=f1e256]: ↗
+        - listitem [ref=f1e257]:
+          - article [ref=f1e258]:
+            - generic [ref=f1e259]:
+              - generic [ref=f1e260]:
+                - generic [ref=f1e261]: "#08 · Proyecto propio"
+                - generic [ref=f1e262]: Autor
+              - heading "siliezar.studio" [level=3] [ref=f1e263]
+              - paragraph [ref=f1e264]: Portafolio personal con escena 3D y un asistente sobre mi trabajo.
+              - paragraph [ref=f1e265]: Diseñé y construí este sitio en React con una escena 3D, animaciones y navegación por recorrido. Implementé Sili, un chat que responde con la información publicada del portafolio, además del despliegue y medidas de seguridad.
+            - generic [ref=f1e266]:
+              - list "Tecnologías" [ref=f1e267]:
+                - listitem [ref=f1e268]: React
+                - listitem [ref=f1e269]: Vite
+                - listitem [ref=f1e270]: Three.js
+                - listitem [ref=f1e271]: GSAP
+                - listitem [ref=f1e272]: Node.js
+                - listitem [ref=f1e273]: Vercel
+              - generic [ref=f1e274]:
+                - link "Demo" [ref=f1e275] [cursor=pointer]:
+                  - /url: https://siliezar.studio
+                  - text: Demo
+                  - generic [ref=f1e276]: ↗
+                - link "Ver repositorio" [ref=f1e277] [cursor=pointer]:
+                  - /url: https://github.com/xsiliezxr/xsiliezxr_portfolio
+                  - text: Ver repositorio
+                  - generic [ref=f1e278]: →
+        - listitem [ref=f1e279]:
+          - article [ref=f1e280]:
+            - generic [ref=f1e281]:
+              - generic [ref=f1e282]:
+                - generic [ref=f1e283]: "#09 · Proyecto propio"
+                - generic [ref=f1e284]: Autor único
+              - heading "Coperex Interfer" [level=3] [ref=f1e285]
+              - paragraph [ref=f1e286]: Backend para gestionar empresas y reportes de una feria.
+              - paragraph [ref=f1e287]: Implementé el login, el módulo de empresas y los reportes. Organicé el proyecto como monorepo con pnpm workspaces y documenté la instalación y la estructura del sistema.
+            - generic [ref=f1e288]:
+              - list "Tecnologías" [ref=f1e289]:
+                - listitem [ref=f1e290]: Node.js
+                - listitem [ref=f1e291]: Express
+                - listitem [ref=f1e292]: PostgreSQL
+                - listitem [ref=f1e293]: MongoDB
+                - listitem [ref=f1e294]: Docker
+                - listitem [ref=f1e295]: pnpm
+              - link "Ver repositorio" [ref=f1e297] [cursor=pointer]:
+                - /url: https://github.com/xsiliezxr/coperex-interfer
+                - text: Ver repositorio
+                - generic [ref=f1e298]: →
+        - listitem [ref=f1e299]:
+          - article [ref=f1e300]:
+            - generic [ref=f1e301]:
+              - generic [ref=f1e302]:
+                - generic [ref=f1e303]: "#10 · Proyecto propio"
+                - generic [ref=f1e304]: Autor único
+              - heading "AR Java" [level=3] [ref=f1e305]
+              - paragraph [ref=f1e306]: Realidad aumentada de escritorio con marcadores ArUco.
+              - paragraph [ref=f1e307]: Implementé la calibración de cámara con un tablero de ajedrez y la guardé en JSON. Diseñé un servicio de cámara con procesos intercambiables y manejo seguro de hilos en JavaFX, y convertí los datos detectados en modelos 3D visibles en pantalla.
+            - generic [ref=f1e308]:
+              - list "Tecnologías" [ref=f1e309]:
+                - listitem [ref=f1e310]: Java
+                - listitem [ref=f1e311]: JavaFX
+                - listitem [ref=f1e312]: OpenCV
+                - listitem [ref=f1e313]: ArUco
+                - listitem [ref=f1e314]: jMonkeyEngine
+              - link "Ver repositorio" [ref=f1e316] [cursor=pointer]:
+                - /url: https://github.com/xsiliezxr/AR_Java
+                - text: Ver repositorio
+                - generic [ref=f1e317]: →
+        - listitem [ref=f1e318]:
+          - article [ref=f1e319]:
+            - generic [ref=f1e320]:
+              - generic [ref=f1e321]:
+                - generic [ref=f1e322]: "#11 · Académico"
+                - generic [ref=f1e323]: Integrador y desarrollador
+              - heading "TaKito" [level=3] [ref=f1e324]
+              - paragraph [ref=f1e325]: Web de restaurante desarrollada con SCRUM por un equipo de más de 10 personas.
+              - paragraph [ref=f1e326]: Integré las ramas de diez compañeros y resolví conflictos de fusión. Desarrollé la vista principal, las transiciones entre vistas y el CRUD de reseñas, además del script de base de datos.
+            - generic [ref=f1e327]:
+              - list "Tecnologías" [ref=f1e328]:
+                - listitem [ref=f1e329]: Java
+                - listitem [ref=f1e330]: JSP
+                - listitem [ref=f1e331]: MySQL
+                - listitem [ref=f1e332]: SCRUM
+              - link "Ver repositorio" [ref=f1e334] [cursor=pointer]:
+                - /url: https://github.com/asiliezar-2024342/TaKito
+                - text: Ver repositorio
+                - generic [ref=f1e335]: →
+        - listitem [ref=f1e336]:
+          - article [ref=f1e337]:
+            - generic [ref=f1e338]:
+              - generic [ref=f1e339]:
+                - generic [ref=f1e340]: "#12 · Hackatón"
+                - generic [ref=f1e341]: Frontend de la landing
+              - heading "CotiRadar" [level=3] [ref=f1e342]
+              - paragraph [ref=f1e343]: Detectar sobreprecios en compras públicas de Latinoamérica.
+              - paragraph [ref=f1e344]: Construí la landing page de un proyecto que compara cotizaciones con contratos históricos y usa IA para presentar posibles sobreprecios de forma clara para el ciudadano.
+            - generic [ref=f1e345]:
+              - list "Tecnologías" [ref=f1e346]:
+                - listitem [ref=f1e347]: Next.js
+                - listitem [ref=f1e348]: FastAPI
+                - listitem [ref=f1e349]: Supabase
+              - generic [ref=f1e350]:
+                - link "Demo" [ref=f1e351] [cursor=pointer]:
+                  - /url: https://web-seven-zeta-97.vercel.app
+                  - text: Demo
+                  - generic [ref=f1e352]: ↗
+                - link "Ver repositorio" [ref=f1e353] [cursor=pointer]:
+                  - /url: https://github.com/Rakataxxd/latam-corruption-radar
+                  - text: Ver repositorio
+                  - generic [ref=f1e354]: →
+        - listitem [ref=f1e355]:
+          - article [ref=f1e356]:
+            - generic [ref=f1e357]:
+              - generic [ref=f1e358]:
+                - generic [ref=f1e359]: "#13 · Proyecto propio"
+                - generic [ref=f1e360]: Autor
+              - heading "JARVIS" [level=3] [ref=f1e361]
+              - paragraph [ref=f1e362]: Asistente personal conectado a WhatsApp.
+              - paragraph [ref=f1e363]: Armé la arquitectura en contenedores con Docker, seguridad y DNS. Integré WhatsApp mediante Evolution API y las primeras llamadas a Google, y documenté la arquitectura y el avance en una bitácora técnica.
+            - generic [ref=f1e364]:
+              - list "Tecnologías" [ref=f1e365]:
+                - listitem [ref=f1e366]: Python
+                - listitem [ref=f1e367]: Docker
+                - listitem [ref=f1e368]: Evolution API
+                - listitem [ref=f1e369]: WhatsApp
+              - link "Ver repositorio" [ref=f1e371] [cursor=pointer]:
+                - /url: https://github.com/xsiliezxr/JarvisForge
+                - text: Ver repositorio
+                - generic [ref=f1e372]: →
+        - listitem [ref=f1e373]:
+          - article [ref=f1e374]:
+            - generic [ref=f1e375]:
+              - generic [ref=f1e376]:
+                - generic [ref=f1e377]: "#14 · Proyecto propio"
+                - generic [ref=f1e378]: Autor único
+              - heading "Bio Links" [level=3] [ref=f1e379]
+              - paragraph [ref=f1e380]: Página de enlaces personalizable y lista para desplegar.
+              - paragraph [ref=f1e381]: Construí una base modular que se configura mediante variables de entorno. Implementé el diseño responsive y enlaces que pueden abrir la aplicación nativa en el celular.
+            - generic [ref=f1e382]:
+              - list "Tecnologías" [ref=f1e383]:
+                - listitem [ref=f1e384]: React
+                - listitem [ref=f1e385]: Vite
+                - listitem [ref=f1e386]: Tailwind
+                - listitem [ref=f1e387]: GSAP
+              - link "Ver repositorio" [ref=f1e389] [cursor=pointer]:
+                - /url: https://github.com/xsiliezxr/bio-links
+                - text: Ver repositorio
+                - generic [ref=f1e390]: →
+    - button "Pieza oculta" [ref=f1e392] [cursor=pointer]
+  - contentinfo [ref=f1e393]:
+    - generic [ref=f1e394]:
+      - generic [ref=f1e395]:
+        - paragraph [ref=f1e396]: Angel Siliezar
+        - paragraph [ref=f1e397]:
+          - generic [ref=f1e398]: En resumen es...
+          - generic [ref=f1e399]: Un apasionado por construir
+        - paragraph [ref=f1e400]: Angel está abierto a oportunidades de trabajo en Guatemala, remoto o por proyectos freelance.
+        - paragraph [ref=f1e401]: Ciudad de Guatemala
+      - generic [ref=f1e402]:
+        - navigation "Recorrido" [ref=f1e403]:
+          - paragraph [ref=f1e404]: Recorrido
+          - list [ref=f1e405]:
+            - listitem [ref=f1e406]:
+              - link "Historia" [ref=f1e407] [cursor=pointer]:
+                - /url: /history
+            - listitem [ref=f1e408]:
+              - link "Experiencia" [ref=f1e409] [cursor=pointer]:
+                - /url: /experiencia
+            - listitem [ref=f1e410]:
+              - link "Galería" [ref=f1e411] [cursor=pointer]:
+                - /url: /gallery
+            - listitem [ref=f1e412]:
+              - link "Reconocimientos" [ref=f1e413] [cursor=pointer]:
+                - /url: /certificaciones
+            - listitem [ref=f1e414]:
+              - link "Proyectos" [ref=f1e415] [cursor=pointer]:
+                - /url: /projects
+            - listitem [ref=f1e416]:
+              - link "Habilidades" [ref=f1e417] [cursor=pointer]:
+                - /url: /skills
+            - listitem [ref=f1e418]:
+              - link "Contacto" [ref=f1e419] [cursor=pointer]:
+                - /url: /contact
+        - navigation "Contacto" [ref=f1e420]:
+          - paragraph [ref=f1e421]: Contacto
+          - list [ref=f1e422]:
+            - listitem [ref=f1e423]:
+              - link "Escribirme" [ref=f1e424] [cursor=pointer]:
+                - /url: /contact
+            - listitem [ref=f1e425]:
+              - link "Email" [ref=f1e426] [cursor=pointer]:
+                - /url: mailto:asiliezar.personal@gmail.com
+            - listitem [ref=f1e427]:
+              - link "LinkedIn" [ref=f1e428] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/angel-siliezar-ce/
+            - listitem [ref=f1e429]:
+              - link "GitHub" [ref=f1e430] [cursor=pointer]:
+                - /url: https://github.com/xsiliezxr
+            - listitem [ref=f1e431]:
+              - link "GitHub Kinal" [ref=f1e432] [cursor=pointer]:
+                - /url: https://github.com/asiliezar-2024342
+            - listitem [ref=f1e433]:
+              - link "asiliezar.personal@gmail.com" [ref=f1e434] [cursor=pointer]:
+                - /url: mailto:asiliezar.personal@gmail.com
+          - button "Pieza oculta" [ref=f1e436] [cursor=pointer]
+    - generic [ref=f1e437]:
+      - paragraph [ref=f1e438]: © 2026 Angel Siliezar. Hecho a mano en Guatemala.
+      - paragraph [ref=f1e439]:
+        - text: "Setup 3D:"
+        - link "Gaming Setup v2" [ref=f1e440] [cursor=pointer]:
+          - /url: https://sketchfab.com/3d-models/gaming-setup-v2-low-poly-c4aafe2ed67841b9b52e80e8e469dbb8
+        - text: ·
+        - link "CC BY 4.0" [ref=f1e441] [cursor=pointer]:
+          - /url: https://creativecommons.org/licenses/by/4.0/
+  - generic:
+    - button "Abrir a Sili" [ref=f1e443] [cursor=pointer]:
+      - img "Imagen de Sili" [ref=f1e444]
+    - region "Hobbies" [ref=f1e445]:
+      - button "Hobbies 0/5" [ref=f1e446] [cursor=pointer]:
+        - generic [ref=f1e449]: 0/5
